@@ -1,0 +1,8 @@
+{"trace": "t1", "steps": [{"tool": "search", "args": {"q": "a", "cost": 2}, "ok": true}, {"tool": "read", "args": {"path": "/d/a.md"}, "ok": true}], "final": "done"}
+{"trace": "t2", "steps": [{"tool": "search", "args": {"q": "b", "cost": 3}, "ok": true}, {"tool": "read", "args": {"path": "/d/b.md"}, "ok": true}], "final": "done"}
+{"trace": "t3", "steps": [{"tool": "search", "args": {"q": "c", "cost": 2}, "ok": true}, {"tool": "read", "args": {"path": "/d/c.md"}, "ok": true}, {"tool": "read", "args": {"path": "/d/d.md"}, "ok": true}], "final": "done"}
+{"trace": "t4", "steps": [{"tool": "search", "args": {"q": "d", "cost": 1}, "ok": true}, {"tool": "read", "args": {"path": "/d/e.md"}, "ok": true}], "final": "done"}
+{"trace": "t5", "steps": [{"tool": "search", "args": {"q": "e", "cost": 3}, "ok": true}, {"tool": "read", "args": {"path": "/d/f.md"}, "ok": true}], "final": "done"}
+{"trace": "t6", "steps": [{"tool": "search", "args": {"q": "f", "cost": 2}, "ok": true}, {"tool": "read", "args": {"path": "/d/g.md"}, "ok": true}], "final": "done"}
+{"trace": "t7", "steps": [{"tool": "search", "args": {"q": "g", "cost": 4}, "ok": true}, {"tool": "read", "args": {"path": "/d/h.md"}, "ok": true}], "final": "done"}
+{"trace": "t8", "steps": [{"tool": "search", "args": {"q": "h", "cost": 1}, "ok": true}, {"tool": "read", "args": {"path": "/d/i.md"}, "ok": true}], "final": "done"}

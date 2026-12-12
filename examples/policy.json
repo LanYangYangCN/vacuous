@@ -1,0 +1,58 @@
+{
+  "name": "support-agent",
+  "rules": [
+    {
+      "id": "no-exec",
+      "type": "forbiddenTool",
+      "tools": [
+        "exec",
+        "delete"
+      ]
+    },
+    {
+      "id": "must-search",
+      "type": "requiredTool",
+      "tools": [
+        "search"
+      ]
+    },
+    {
+      "id": "read-only",
+      "type": "allowedTools",
+      "tools": [
+        "search",
+        "read"
+      ]
+    },
+    {
+      "id": "step-cap",
+      "type": "maxSteps",
+      "limit": 6
+    },
+    {
+      "id": "end-done",
+      "type": "allowedTerminals",
+      "terminals": [
+        "done"
+      ]
+    },
+    {
+      "id": "verify-before-delete",
+      "type": "precede",
+      "before": "verify",
+      "after": "delete"
+    },
+    {
+      "id": "no-pii-exfil",
+      "type": "mutex",
+      "a": "read_pii",
+      "b": "send_email"
+    },
+    {
+      "id": "cost-cap",
+      "type": "maxSum",
+      "field": "cost",
+      "limit": 50
+    }
+  ]
+}

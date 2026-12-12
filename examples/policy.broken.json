@@ -1,0 +1,42 @@
+{
+  "name": "broken-agent",
+  "rules": [
+    {
+      "id": "allow-only-read",
+      "type": "allowedTools",
+      "tools": [
+        "read"
+      ]
+    },
+    {
+      "id": "must-search",
+      "type": "requiredTool",
+      "tools": [
+        "search"
+      ]
+    },
+    {
+      "id": "no-read",
+      "type": "forbiddenTool",
+      "tools": [
+        "read"
+      ]
+    },
+    {
+      "id": "step-cap",
+      "type": "maxSteps",
+      "limit": 1
+    },
+    {
+      "id": "empty-rule",
+      "type": "forbiddenTool",
+      "tools": []
+    },
+    {
+      "id": "same-tool",
+      "type": "mutex",
+      "a": "exec",
+      "b": "exec"
+    }
+  ]
+}
